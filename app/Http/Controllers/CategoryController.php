@@ -1,4 +1,5 @@
 <?php
+
 namespace App\Http\Controllers;
 
 use App\Models\Category;
@@ -60,7 +61,8 @@ public function destroy(Category $category)
 {
     $category->delete();
 
-    return redirect()->route('categories.index')
-        ->with('success', 'Kategori berhasil dihapus.');
+    return redirect()
+        ->route('categories.index')
+        ->with('success', 'Kategori berhasil dihapus');
 }
 }
